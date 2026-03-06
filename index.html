@@ -1,0 +1,51 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SISTEMA DE ENDEREÇAMENTO | MAGNATA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>CONSULTA <span class="blue-text">MAGNATA</span></h1>
+        <p>DIGITE O CEP PARA RASTREAR A LOCALIZAÇÃO COMPLETA</p>
+    </header>
+
+    <main class="container-premium">
+        <section class="search-area">
+            <input type="text" id="cep" placeholder="00000-000" maxlength="9">
+            <button onclick="buscarEndereco()">LOCALIZAR AGORA</button>
+        </section>
+
+        <section id="resultado" class="data-grid">
+            <div class="data-card full">
+                <label>LOGRADOURO (RUA/AVENIDA)</label>
+                <p id="rua">---</p>
+            </div>
+            <div class="data-card">
+                <label>BAIRRO</label>
+                <p id="bairro">---</p>
+            </div>
+            <div class="data-card">
+                <label>CIDADE</label>
+                <p id="cidade">---</p>
+            </div>
+            <div class="data-card">
+                <label>ESTADO</label>
+                <p id="estado">---</p>
+            </div>
+            <div class="data-card">
+                <label>CEP CONFIRMADO</label>
+                <p id="cep-res">---</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

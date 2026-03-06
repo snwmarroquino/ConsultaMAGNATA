@@ -1,0 +1,135 @@
+
+
+:root {
+    --primary-blue: #0056b3;
+    --dark-blue: #002d5c;
+    --bg-light: #f4f7f6;
+    --white: #ffffff;
+    --text-dark: #1a1a1a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* --- Título em cima --- */
+.main-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.main-header h1 {
+    font-weight: 900;
+    font-size: 3rem;
+    letter-spacing: -2px;
+    color: var(--dark-blue);
+}
+
+.blue-text {
+    color: var(--primary-blue);
+}
+
+.main-header p {
+    font-weight: 700;
+    font-size: 0.8rem;
+    color: #666;
+    letter-spacing: 3px;
+    margin-top: -5px;
+}
+
+/* --- Quadrado Maior (Container) --- */
+.container-premium {
+    background: var(--white);
+    width: 100%;
+    max-width: 800px; /* Bem maior como solicitado */
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+    border-left: 15px solid var(--dark-blue);
+}
+
+/* --- Área de Busca --- */
+.search-area {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+input {
+    flex: 2;
+    padding: 20px;
+    font-size: 1.2rem;
+    border: 2px solid #e1e1e1;
+    border-radius: 10px;
+    font-weight: 700;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: var(--primary-blue);
+}
+
+button {
+    flex: 1;
+    background: var(--dark-blue);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: 0.3s;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    background: var(--primary-blue);
+    transform: translateY(-2px);
+}
+
+/* --- Grid de Resultados --- */
+.data-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.data-card {
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 12px;
+    border-bottom: 4px solid #eee;
+}
+
+.full {
+    grid-column: span 2; /* Logradouro ocupa a linha toda */
+}
+
+.data-card label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 900;
+    color: var(--primary-blue);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.data-card p {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--dark-blue);
+}
